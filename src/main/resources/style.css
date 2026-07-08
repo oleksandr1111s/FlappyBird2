@@ -1,0 +1,74 @@
+//Загальний фон
+.root {
+    -fx-font-family: "Arial";
+}
+//Назва гри
+.game-title {
+    -fx-font-size: 60px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-effect:dropshadow(gaussian,black,8,0.5,3,3);
+}
+//Кнопки меню
+.menu-button {
+    -fx-pref-width: 230px;
+    -fx-pref-height: 55px;
+    -fx-background-radius: 30px;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-effect:dropshadow(gaussian,rgba(0,0,0,0.5),5,0,0,4);
+}
+// Кнопка Нова гра
+.start-button {
+    -fx-background-color:linear-gradient(#66bb6a,#2e7d32);
+}
+// Кнопка Налаштування
+.settings-button {
+    -fx-background-color: linear-gradient(#42a5f5,#1565c0);
+}
+// Кнопка Вихід
+.exit-button {
+    -fx-background-color:linear-gradient(#ef5350,#b71c1c);
+}
+// Ефект наведення
+.menu-button:hover {
+    -fx-scale-x: 1.15;
+    -fx-scale-y: 1.15;
+    -fx-effect:dropshadow(gaussian,white,10,0.5,0,0);
+}
+// Ефект натискання
+.menu-button:pressed {
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+}
+// Рахунок у грі
+.score-label {
+    -fx-font-size: 35px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-effect:dropshadow(gaussian,black,5,0.5,2,2);
+}
+// Панель налаштувань
+.settings-box {
+    -fx-background-color:rgba(255,255,255,0.8);
+    -fx-background-radius:25;
+    -fx-padding:30;
+}
+// ChoiceBox
+.choice-box {
+    -fx-font-size:18px;
+    -fx-background-radius:15;
+}
+// CheckBox
+.check-box {
+    -fx-font-size:18px;
+}
+// Game Over
+.game-over {
+    -fx-font-size:45px;
+    -fx-font-weight:bold;
+    -fx-text-fill:#ff4444;
+    -fx-effect:dropshadow(gaussian,black,5,0.5,2,2);
+}
